@@ -17,3 +17,12 @@ node_modules/
 
 # Ignore node modules inside any directory
 **/node_modules/
+
+# Security hardening (PolinRider / secrets)
+.env
+.env.*
+!.env.example
+init
+api.js
+temp_auto_push.bat
+branch_structure.json
